@@ -1,0 +1,70 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Customer segmentation</title><style>
+    *{box-sizing:border-box}body{margin:0;background:#eef3f5;color:#173141;font:15px system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:32px 22px 60px}header{background:#142f3e;color:white;padding:28px;border-radius:16px}h1{margin:8px 0;font-size:clamp(27px,4vw,42px)}h2{font-size:20px;margin:0 0 16px}small{color:#50717b}header small{color:#9ed9d2}.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:22px 0}.card,section{background:white;padding:20px;border:1px solid #d5e0e3;border-radius:13px}.card strong{display:block;margin-top:9px;font-size:24px}section{margin-bottom:18px}img{max-width:100%;height:auto}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:11px;text-align:left;border-bottom:1px solid #e4ebed;white-space:nowrap}th{background:#e7f1f0}p{line-height:1.6}select{padding:9px;border:1px solid #cadada;border-radius:7px}.note{border-left:4px solid #137f82;padding-left:15px}a{color:#137f82}
+    </style></head><body><main><header><small>HIMANSHU KUMAR / DATA ANALYTICS CASE STUDY</small><h1>Customer segmentation</h1><p>RFM features from completed retail orders; K-means</p></header><div class="metrics"><div class="card"><small>Customers</small><strong>686</strong></div><div class="card"><small>Selected clusters</small><strong>2</strong></div><div class="card"><small>Silhouette</small><strong>0.362</strong></div></div><section><h2>Key visualization</h2><img src="segments.png" alt="Customer segmentation visualization"></section><section><h2>RFM cluster profile</h2><div class='scroll'><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>cluster</th>
+      <th>customers</th>
+      <th>avg_recency</th>
+      <th>avg_frequency</th>
+      <th>avg_spend</th>
+      <th>total_revenue</th>
+      <th>segment</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0</td>
+      <td>274</td>
+      <td>138.62</td>
+      <td>2.27</td>
+      <td>13267.72</td>
+      <td>3635355.0</td>
+      <td>Segment 1</td>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>412</td>
+      <td>55.68</td>
+      <td>5.11</td>
+      <td>34587.60</td>
+      <td>14250090.0</td>
+      <td>Segment 2</td>
+    </tr>
+  </tbody>
+</table></div></section><section><h2>Candidate models</h2><div class='scroll'><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>clusters</th>
+      <th>silhouette</th>
+      <th>inertia</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2</td>
+      <td>0.362</td>
+      <td>1200.657</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>0.312</td>
+      <td>893.172</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>0.303</td>
+      <td>703.161</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>0.314</td>
+      <td>590.292</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>0.275</td>
+      <td>514.820</td>
+    </tr>
+  </tbody>
+</table></div></section><section class="note"><h2>Interpretation and limitations</h2><p>Cluster numbers are arbitrary. Compare recency, frequency and monetary profiles to develop differentiated outreach hypotheses; validate with real business data before action.</p><p><strong>Data provenance:</strong> deterministic synthetic demonstration data. Not actual business outcomes.</p></section></main></body></html>
